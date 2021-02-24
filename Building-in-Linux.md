@@ -35,4 +35,4 @@ After compiling run:
 
 `$ ./[FILE-NAME]`
 
-If you didn't use `-o` after g++ the file name will default to a.out
+If you didn't use `-o` after `g++` the file name will default to a.out
