@@ -1,3 +1,5 @@
+### https://github.com/DannyXjsu/RPG-Town/wiki[Home]
+
 ## Explaining the save file
 The save file is nothing but a text file with a ".save" extension.
 
