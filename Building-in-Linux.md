@@ -11,10 +11,11 @@ Arch Linux:
 
 `$ sudo pacman -S g++`
 
-If you use a different package manager, use that one instead.    
+If you use a different package manager, use that one instead.
+
 To install ncurses in a Debian-based OS:
 
-`$ sudo apt-get install libncurses5-dev libncursesw5-dev`
+`$ sudo apt install libncurses5-dev libncursesw5-dev`
 
 Arch Linux:
 
