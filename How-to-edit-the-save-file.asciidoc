@@ -45,11 +45,11 @@ In a normal, unmodified, save file, you'd see something like this:
 0
 ----
 Now it might look really confusing but it isn't, once you know how the save game works you'll realize it's fairly simple and a bit organized.
-The lines between 1 and 17 are "resources", it's the houses you have, the population, amount of food, wood, stones, etc... I'll get into details later.
+The lines between 1 and 18 are "resources", it's the houses you have, the population, amount of food, wood, stones, etc... I'll get into details later.
 
-Lines between 18 and 30 are the amount of resources you need for building a certain thing.
+Lines between 19 and 31 are the amount of resources you need for building a certain thing.
 
-Lines between 31 and 38 are boolean that locks/unlocks the buildings from the town tab, unlocking the 38th will unlock the barracks and it will show up in the town tab building list.
+Lines between 32 and 39 are boolean that locks/unlocks the buildings from the town tab, unlocking the 38th will unlock the barracks and it will show up in the town tab building list.
 
 
 ## How to change what I need?
@@ -74,4 +74,34 @@ If you wanna change your resources, here's a guide:
 0 //stonework - 15
 0 //lumbermill - 16
 0 //armory - 17
+0 //barracks - 18
+----
+
+If you wanna change the requirements:
+----
+280 //Required Wood for house - 19
+280 //house stone  - 20
+700 //storage bricks - 21
+700 //storage boards - 22
+1120 //monument bricks - 23
+1120 //monument boards - 24
+280 //farm wood - 25
+560 //stonework stone - 26
+1400 //lumbermill wood - 27
+420 //armory leather - 28
+420 //armory stone - 29
+1960 //barracks bricks - 30
+1400 //barracks boards - 31
+----
+
+If you wanna change the unlocks:
+----
+1 //house - 32
+0 //storage - 33
+0 //monument - 34
+1 //farm - 35
+0 //stonework - 36
+0 //lumbermill - 37
+0 //armory - 38
+0 //barracks - 39
 ----
