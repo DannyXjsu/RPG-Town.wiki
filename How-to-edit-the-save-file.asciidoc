@@ -23,6 +23,8 @@ In a normal, unmodified, save file, you'd see something like this:
 0
 0
 0
+0
+0
 280
 280
 700
@@ -47,11 +49,11 @@ In a normal, unmodified, save file, you'd see something like this:
 0
 ----
 Now it might look really confusing but it isn't, once you know how the save game works you'll realize it's fairly simple and a bit organized.
-The lines between 1 and 18 are "resources", it's the houses you have, the population, amount of food, wood, stones, etc... I'll get into details later.
+The lines between 1 and 20 are "resources", it's the houses you have, the population, amount of food, wood, stones, etc... I'll get into details later.
 
-Lines between 19 and 31 are the amount of resources you need for building a certain thing.
+Lines between 21 and 33 are the amount of resources you need for building a certain thing.
 
-Lines between 32 and 39 are boolean that locks/unlocks the buildings from the town tab, unlocking the 38th will unlock the barracks and it will show up in the town tab building list.
+Lines between 34 and 41 are boolean that locks/unlocks the buildings from the town tab, unlocking the 38th will unlock the barracks and it will show up in the town tab building list.
 
 
 ## How to change what I need?
@@ -63,47 +65,49 @@ If you wanna change your resources, here's a guide:
 0 //Total of Food - line 2
 0 //The maximum amount of army allowed - 3
 0 //Army amount - 4
-0 //wood - 5
-0 //stone - 6
-0 //leather - 7
-0 //boards - 8
-0 //armor - 9
-0 //bricks - 10
-0 //house - 11
-0 //storage - 12
-0 //monument - 13
-0 //farm - 14
-0 //stonework - 15
-0 //lumbermill - 16
-0 //armory - 17
-0 //barracks - 18
+0 //workers -5
+0 //free workers 6
+0 //wood - 7
+0 //stone - 8
+0 //leather - 9
+0 //boards - 10
+0 //armor - 11
+0 //bricks - 12
+0 //house - 13
+0 //storage - 14
+0 //monument - 15
+0 //farm - 16
+0 //stonework - 17
+0 //lumbermill - 18
+0 //armory - 19
+0 //barracks - 20
 ----
 
 If you wanna change the requirements:
 ----
-280 //Required Wood for house - 19
-280 //house stone  - 20
-700 //storage bricks - 21
-700 //storage boards - 22
-1120 //monument bricks - 23
-1120 //monument boards - 24
-280 //farm wood - 25
-560 //stonework stone - 26
-1400 //lumbermill wood - 27
-420 //armory leather - 28
-420 //armory stone - 29
-1960 //barracks bricks - 30
-1400 //barracks boards - 31
+280 //Required Wood for house - 21
+280 //house stone  - 22
+700 //storage bricks - 23
+700 //storage boards - 24
+1120 //monument bricks - 25
+1120 //monument boards - 26
+280 //farm wood - 27
+560 //stonework stone - 28
+1400 //lumbermill wood - 29
+420 //armory leather - 30
+420 //armory stone - 31
+1960 //barracks bricks - 32
+1400 //barracks boards - 33
 ----
 
 If you wanna change the unlocks:
 ----
-1 //house - 32
-0 //storage - 33
-0 //monument - 34
-1 //farm - 35
-0 //stonework - 36
-0 //lumbermill - 37
-0 //armory - 38
-0 //barracks - 39
+1 //house - 34
+0 //storage - 35
+0 //monument - 36
+1 //farm - 37
+0 //stonework - 38
+0 //lumbermill - 39
+0 //armory - 40
+0 //barracks - 41
 ----
