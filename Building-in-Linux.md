@@ -1,5 +1,4 @@
-## Before Starting
-Keep in mind that this game was not made for Linux, major issues can happen
+### Keep in mind that this game was not made for Linux, major issues can happen
 ## Requirements 
 You'll need:
 * g++
