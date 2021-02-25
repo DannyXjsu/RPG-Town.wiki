@@ -12,7 +12,7 @@ Arch Linux:
 
 `$ sudo pacman -S g++`
 
-If you use a different package manager, use that one instead.
+If you use a different package manager, use that one instead of apt or pacman.
 
 To install ncurses in a Debian-based OS:
 
