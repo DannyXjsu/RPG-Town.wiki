@@ -51,7 +51,7 @@ The lines between 1 and 20 are "resources", it's the houses you have, the popula
 
 Lines between 21 and 33 are the amount of resources you need for building a certain thing.
 
-Lines between 34 and 41 are boolean that locks/unlocks the buildings from the town tab, unlocking the 38th will unlock the barracks and it will show up in the town tab building list.
+Lines between 34 and 41 are boolean that locks/unlocks the buildings from the town tab, unlocking the 41th will unlock the barracks and it will show up in the town tab building list.
 
 
 ## How to change what I need?
